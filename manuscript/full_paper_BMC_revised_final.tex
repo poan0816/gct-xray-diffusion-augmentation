@@ -1,0 +1,146 @@
+\documentclass[UTF8]{ctexart}
+\usepackage[a4paper,margin=2.2cm]{geometry}
+\usepackage{graphicx}
+\usepackage{booktabs}
+\usepackage{amsmath}
+\usepackage{siunitx}
+\usepackage{hyperref}
+\usepackage[numbers,sort&compress]{natbib}
+\usepackage{caption}
+\usepackage{float}
+\hypersetup{colorlinks=true,linkcolor=black,citecolor=black,urlcolor=blue}
+\title{面向小样本骨巨细胞瘤 X-ray ROI 分类的结构约束扩散增强内部评估研究}
+\author{PY}
+\date{}
+\begin{document}
+\maketitle
+
+\begin{abstract}
+骨巨细胞瘤 X-ray 分类属于小样本专病医学影像问题。本文在固定 image-level internal validation 协议下评估结构约束扩散增强是否能改善 ROI crop GCT-vs-Other 二分类。所有合成及派生样本仅进入训练集，validation 和 TEST 始终为真实图像。主结果显示，v4-51 在内部 TEST 上获得数值最高平均 PR-AUC，并与 inpaint-selected25 并列数值最高平均 ROC-AUC；但 Oversample25 在固定阈值 Accuracy、F1 和 Sensitivity 上数值最高。外部 v6 pilot 为负向探索，未建立外部泛化。结论限于严格筛选与真实图验证下的部分排序指标收益，不支持临床部署或全面优于强非生成式增强。
+\end{abstract}
+
+\textbf{Keywords:} giant cell tumor of bone; X-ray; ROI crop; diffusion augmentation; ControlNet; small-sample classification
+
+\section{Background}
+GCT 的影像学判断通常依赖病灶区域及邻近骨性结构，因此病灶中心化 ROI crop 是本任务的合理输入形式。本文使用公开去标识 BTXRD 数据构建 GCT-vs-Other ROI512 二分类任务，评估训练侧增强是否改善真实 ROI 图像上的内部判别能力。扩散增强被定位为训练侧研究策略，而不是临床可部署系统。
+
+\section{Methods}
+\subsection{Study design and data}
+本研究为 image-level internal validation study。真实图像固定划分为 train 72+72、validation 9+9 和 TEST 10+10。所有 synthetic、inpainting、copy-paste、DiffMix、QScore 和 DA-QScore 派生样本仅进入训练集；validation 和 TEST 始终为真实图像。当前数据缺少可靠患者、病例或检查级映射，因此不声称 patient-level split。
+
+\begin{figure}[H]
+\centering
+\includegraphics[width=\linewidth]{../figures/main/figure1_workflow.pdf}
+\caption{Study workflow. Synthetic and derived samples were restricted to training; validation and TEST remained real-image only.}
+\label{fig:workflow}
+\end{figure}
+
+\subsection{ROI preprocessing and diffusion augmentation}
+ROI 由 BTXRD LabelMe rectangle 或 polygon 标注生成，按病灶外接矩形中心裁剪、缩放并填充为 512$\times$512。v4 条件图结合 ROI mask、病灶边界/轮廓及弱全局骨性上下文。v4-B 由训练侧 72 个条件生成候选图像，v4-51 为人工筛选保留的 51 张候选。v4-random25 是 random subset from the human-screened v4-51 pool，并非原始 72 候选中的随机子集。
+
+\subsection{Classifier training and metrics}
+主分类器为 ImageNet 初始化 ResNet18。输入为 224$\times$224 三通道 ROI，使用 AdamW、BCEWithLogitsLoss、positive-class weighting 和 weighted sampler。每个主方法以 seeds 42、123、3407 重复训练，按 validation PR-AUC 选择 checkpoint。
+
+The weighted binary cross-entropy loss was:
+\[
+\mathcal{L} = -\frac{1}{N}\sum_{i=1}^{N}\left[w_{+}y_i\log\sigma(z_i) + (1-y_i)\log(1-\sigma(z_i))\right],
+\quad w_{+}=\frac{n_{\mathrm{negative}}}{n_{\mathrm{positive}}}.
+\]
+ROC-AUC was interpreted as \(P(s_{+}>s_{-})\). Precision, Sensitivity/Recall, Specificity and F1 were:
+\[
+\mathrm{Precision}=\frac{TP}{TP+FP},\quad
+\mathrm{Sensitivity}=\frac{TP}{TP+FN},\quad
+\mathrm{Specificity}=\frac{TN}{TN+FP},
+\]
+\[
+\mathrm{F1}=\frac{2\,\mathrm{Precision}\,\mathrm{Recall}}{\mathrm{Precision}+\mathrm{Recall}}.
+\]
+PR-AUC summarized the precision-recall curve across thresholds. Primary TEST metrics used threshold 0.5. In validation-calibrated sensitivity analysis,
+\[
+\theta^*=\arg\max_{\theta}\mathrm{F1}_{\mathrm{val}}(\theta),
+\]
+with ties resolved by higher validation Sensitivity, higher Specificity, and then higher threshold. Across three seeds,
+\[
+\bar{m}=\frac{1}{3}\sum_{s=1}^{3}m_s,\quad
+\mathrm{SD}=\sqrt{\frac{1}{2}\sum_{s=1}^{3}(m_s-\bar{m})^2}.
+\]
+
+\section{Results}
+\subsection{Internal TEST performance}
+Table~\ref{tab:main-results} and Figure~\ref{fig:main-metrics} summarize internal real-image TEST performance. v4-51 showed the numerically highest mean PR-AUC and tied with inpaint-selected25 for numerically highest mean ROC-AUC. Oversample25 remained numerically highest for fixed-threshold Accuracy, F1 and Sensitivity.
+
+\input{tables/table1_main_results.tex}
+
+\begin{figure}[H]
+\centering
+\includegraphics[width=\linewidth]{../figures/main/figure2_main_metrics.pdf}
+\caption{Main internal TEST metrics. Bars show mean across three seeds and SD error bars. Comparisons are descriptive.}
+\label{fig:main-metrics}
+\end{figure}
+
+\begin{figure}[H]
+\centering
+\includegraphics[width=0.9\linewidth]{../figures/main/figure3_metric_divergence.pdf}
+\caption{Divergence between ranking metrics and fixed-threshold metrics. Rank 1 indicates the numerically highest mean score.}
+\label{fig:metric-divergence}
+\end{figure}
+
+\subsection{Threshold sensitivity and boundary evidence}
+\input{tables/table2_threshold_sensitivity.tex}
+\input{tables/table3_boundary_summary.tex}
+
+\begin{figure}[H]
+\centering
+\includegraphics[width=\linewidth]{../figures/main/figure4_boundary_summary.pdf}
+\caption{Boundary evidence across full-image input, segmentation, low-sample analyses and external v6 pilot.}
+\label{fig:boundary}
+\end{figure}
+
+The external v6 pilot was a small inference-only negative exploratory analysis and did not establish external validation.
+\input{tables/table4_or_supp_external_v6.tex}
+
+\section{Discussion}
+The main finding is metric-dependent. Structure-constrained diffusion augmentation provided a descriptive ranking-metric signal under the internal ROI protocol, but it did not dominate fixed-threshold F1 or Sensitivity. Oversample25 is a strong baseline because it repeats real positive ROI examples and avoids synthetic-domain shift while using the same weighting and sampling protocol. v4-51 and inpaint-selected25 rely on human screening and AI-assisted organization or review, so screening bias remains a central limitation. The external v6 pilot failure further limits any generalization claim.
+
+\section{Limitations}
+The study is small, with TEST limited to 10 GCT and 10 Other images. The split is image-level only. The non-GCT manifest is fixed but not proven random, stratified or matched. v4-51 and inpaint-selected25 depend on human screening, and synthetic realism was not independently validated by blinded experts. External v6 was negative and exploratory. Three seeds share the same split and do not estimate split uncertainty.
+
+\section{Conclusions}
+Under a fixed image-level internal ROI protocol, structure-constrained diffusion augmentation may provide a conditional ranking-metric signal after strict screening and real-image validation. The evidence does not support clinical deployment, broad external generalization, or comprehensive superiority over strong non-generative baselines.
+
+\section{Declarations}
+\subsection*{Ethics approval and consent to participate}
+This study used a publicly available de-identified BTXRD dataset. The original ethical approval and consent procedures for the dataset were reported by the dataset providers. The present study was a secondary analysis of publicly available de-identified data and did not involve new participant recruitment or collection of identifiable personal information.
+
+\subsection*{Consent for publication}
+Not applicable. This study used publicly available de-identified radiographic images and did not include identifiable personal information.
+
+\subsection*{Availability of data and materials}
+The BTXRD dataset analyzed in this study is publicly available at \url{https://doi.org/10.6084/m9.figshare.27865398}. Fixed manifests, derived result tables, figure-generation scripts, source-trace files, and analysis scripts generated for this manuscript will be made available at \texttt{[GITHUB\_URL]}. Original BTXRD radiographic images are not redistributed in the GitHub repository and should be obtained from the original data source. External pilot data are not publicly redistributed because redistribution permission has not been confirmed. Large model checkpoints are not included in the repository unless separately confirmed by the author.
+
+\subsection*{Competing interests}
+The author declares that there are no competing interests.
+
+\subsection*{Funding}
+This research received no specific grant from any funding agency in the public, commercial, or not-for-profit sectors.
+
+\subsection*{Authors' contributions}
+PY conceived the study, implemented the diffusion augmentation pipeline, performed the downstream experiments, conducted the evidence audit, generated the figures and tables, analyzed the results, and drafted the manuscript. The author read and approved the final manuscript.
+
+\subsection*{Acknowledgements}
+The author thanks the BTXRD dataset providers for making the public de-identified bone tumor radiograph dataset available. The author also thanks [SUPERVISOR NAME] for academic guidance and feedback during the study.
+
+\subsection*{Code availability}
+The code for preprocessing, experiment configuration, result summarization, evidence tracing, and figure/table generation will be made available at \texttt{[GITHUB\_URL]}. Large model checkpoints, original radiographic images, and external pilot data are not included in the repository.
+
+\subsection*{Use of AI tools}
+During the preparation of this work, OpenAI ChatGPT and OpenAI Codex were used to assist with manuscript structure organization, language editing, code-review assistance, figure/table organization, and evidence-audit documentation. AI tools were also used to assist in organizing and reviewing synthetic-sample screening records. The tools were not used to make autonomous scientific conclusions or autonomous inclusion/exclusion decisions. Final experimental decisions, interpretation of results, manuscript content, and retained/excluded status of synthetic samples were reviewed and determined by the author. No identifiable patient information was intentionally provided to these tools. The author takes full responsibility for the content of the manuscript.
+
+\section{Supplementary material}
+Supplementary figures S1--S3 are provided in the \texttt{supplementary/} directory.
+
+\nocite{*}
+\bibliographystyle{plainnat}
+\bibliography{references}
+
+\end{document}

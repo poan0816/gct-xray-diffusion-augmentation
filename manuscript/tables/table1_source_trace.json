@@ -1,0 +1,43 @@
+{
+  "generated_at_utc": "2026-06-19T11:39:00.198909+00:00",
+  "script": "D:\\GCT_Project\\tools\\build_bmc_revision_package_20260619.py",
+  "project_root": "D:\\GCT_Project",
+  "freeze_dir": "D:\\GCT_Project\\paper_freeze_20260619",
+  "source_files": [
+    {
+      "path": "results/downstream/protocol_checks/bmc_revision_audit_20260616/main_results_mean_sd_ci.csv",
+      "absolute_path": "D:\\GCT_Project\\paper_freeze_20260619\\results\\downstream\\protocol_checks\\bmc_revision_audit_20260616\\main_results_mean_sd_ci.csv",
+      "sha256": "cbed377ce7bab8204f5e890ac8601b358db4e2c90564f75e361617a48e5536d8",
+      "fields_used": [
+        "group",
+        "metric",
+        "mean",
+        "sd"
+      ],
+      "filters": "main methods and six metrics"
+    }
+  ],
+  "filters": {
+    "methods": [
+      "Real",
+      "StrongAug",
+      "Oversample25",
+      "ROI-CopyPaste25",
+      "v4-random25",
+      "v4-51",
+      "inpaint-selected25"
+    ],
+    "metrics": [
+      "roc_auc",
+      "pr_auc",
+      "accuracy",
+      "f1",
+      "sensitivity",
+      "specificity"
+    ]
+  },
+  "outputs": {
+    "tex": "D:\\GCT_Project\\paper_revision_BMC_20260619\\tables\\table1_main_results.tex"
+  },
+  "notes": []
+}

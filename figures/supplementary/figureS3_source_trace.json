@@ -1,0 +1,54 @@
+{
+  "generated_at_utc": "2026-06-19T11:39:00.184618+00:00",
+  "script": "D:\\GCT_Project\\paper_revision_BMC_20260619\\supplementary\\figureS3_make_external_v6.py",
+  "project_root": "D:\\GCT_Project",
+  "freeze_dir": "D:\\GCT_Project\\paper_freeze_20260619",
+  "source_files": [
+    {
+      "path": "results/external_pilot_v6/metrics/external_results_summary_case_level.csv",
+      "absolute_path": "D:\\GCT_Project\\paper_freeze_20260619\\results\\external_pilot_v6\\metrics\\external_results_summary_case_level.csv",
+      "sha256": "a48aa04057a4a124712de04e29a693aa62254ed02fa0d6b7949d506e2bee634a",
+      "fields_used": [
+        "method",
+        "n_seeds",
+        "n_cases",
+        "n_pos",
+        "n_neg",
+        "roc_auc_mean",
+        "roc_auc_std",
+        "pr_auc_mean",
+        "pr_auc_std",
+        "accuracy_mean",
+        "accuracy_std",
+        "balanced_accuracy_mean",
+        "balanced_accuracy_std",
+        "f1_mean",
+        "f1_std",
+        "precision_mean",
+        "precision_std",
+        "sensitivity_mean",
+        "sensitivity_std",
+        "specificity_mean",
+        "specificity_std",
+        "tp_mean",
+        "tp_std",
+        "fp_mean",
+        "fp_std",
+        "tn_mean",
+        "tn_std",
+        "fn_mean",
+        "fn_std"
+      ],
+      "filters": "all external methods"
+    }
+  ],
+  "filters": {},
+  "outputs": {
+    "pdf": "D:\\GCT_Project\\paper_revision_BMC_20260619\\supplementary\\figureS3_external_v6.pdf",
+    "png_preview": "D:\\GCT_Project\\paper_revision_BMC_20260619\\supplementary\\figureS3_external_v6.png",
+    "script": "D:\\GCT_Project\\paper_revision_BMC_20260619\\supplementary\\figureS3_make_external_v6.py"
+  },
+  "notes": [
+    "Negative exploratory pilot; not external validation success."
+  ]
+}

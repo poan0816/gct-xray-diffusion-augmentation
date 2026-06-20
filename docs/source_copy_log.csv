@@ -1,0 +1,81 @@
+source,destination,reason
+<PROJECT_ROOT>\paper_revision_BMC_20260619\full_paper_zh_BMC_revised_final.md,manuscript/full_paper_zh_BMC_revised_final.md,revision manuscript file
+<PROJECT_ROOT>\paper_revision_BMC_20260619\full_paper_BMC_revised_final.tex,manuscript/full_paper_BMC_revised_final.tex,revision manuscript file
+<PROJECT_ROOT>\paper_revision_BMC_20260619\references.bib,manuscript/references.bib,revision manuscript file
+<PROJECT_ROOT>\paper_revision_BMC_20260619\latex_compile_report.md,manuscript/latex_compile_report.md,revision manuscript file
+<PROJECT_ROOT>\paper_revision_BMC_20260619\revision_log.md,manuscript/revision_log.md,revision manuscript file
+<PROJECT_ROOT>\paper_revision_BMC_20260619\BMC_submission_checklist.md,manuscript/BMC_submission_checklist.md,revision manuscript file
+<PROJECT_ROOT>\paper_revision_BMC_20260619\CLAIM_TRIPOD_AI_alignment_check.md,manuscript/CLAIM_TRIPOD_AI_alignment_check.md,revision manuscript file
+<PROJECT_ROOT>\paper_revision_BMC_20260619\final_go_no_go_recommendation.md,manuscript/final_go_no_go_recommendation.md,revision manuscript file
+<PROJECT_ROOT>\paper_revision_BMC_20260619\unsupported_claims.md,manuscript/unsupported_claims.md,revision manuscript file
+<PROJECT_ROOT>\paper_revision_BMC_20260619\submission_pending_items.md,manuscript/submission_pending_items_internal_template.md,author-confirmation administrative template
+<PROJECT_ROOT>\paper_revision_BMC_20260619\figures\figure1_workflow.pdf,figures/main/figure1_workflow.pdf,main figure asset or trace
+<PROJECT_ROOT>\paper_revision_BMC_20260619\figures\figure1_workflow.png,figures/main/figure1_workflow.png,main figure asset or trace
+<PROJECT_ROOT>\paper_revision_BMC_20260619\figures\figure1_workflow.svg,figures/main/figure1_workflow.svg,main figure asset or trace
+<PROJECT_ROOT>\paper_revision_BMC_20260619\figures\figure2_main_metrics.pdf,figures/main/figure2_main_metrics.pdf,main figure asset or trace
+<PROJECT_ROOT>\paper_revision_BMC_20260619\figures\figure2_main_metrics.png,figures/main/figure2_main_metrics.png,main figure asset or trace
+<PROJECT_ROOT>\paper_revision_BMC_20260619\figures\figure3_metric_divergence.pdf,figures/main/figure3_metric_divergence.pdf,main figure asset or trace
+<PROJECT_ROOT>\paper_revision_BMC_20260619\figures\figure3_metric_divergence.png,figures/main/figure3_metric_divergence.png,main figure asset or trace
+<PROJECT_ROOT>\paper_revision_BMC_20260619\figures\figure4_boundary_summary.pdf,figures/main/figure4_boundary_summary.pdf,main figure asset or trace
+<PROJECT_ROOT>\paper_revision_BMC_20260619\figures\figure4_boundary_summary.png,figures/main/figure4_boundary_summary.png,main figure asset or trace
+<PROJECT_ROOT>\paper_revision_BMC_20260619\figures\figure1_source_trace.json,figures/main/figure1_source_trace.json,main figure asset or trace
+<PROJECT_ROOT>\paper_revision_BMC_20260619\figures\figure2_source_trace.json,figures/main/figure2_source_trace.json,main figure asset or trace
+<PROJECT_ROOT>\paper_revision_BMC_20260619\figures\figure3_source_trace.json,figures/main/figure3_source_trace.json,main figure asset or trace
+<PROJECT_ROOT>\paper_revision_BMC_20260619\figures\figure4_source_trace.json,figures/main/figure4_source_trace.json,main figure asset or trace
+<PROJECT_ROOT>\paper_revision_BMC_20260619\supplementary\figureS1_segmentation.pdf,figures/supplementary/figureS1_segmentation.pdf,supplementary figure asset or trace
+<PROJECT_ROOT>\paper_revision_BMC_20260619\supplementary\figureS1_segmentation.png,figures/supplementary/figureS1_segmentation.png,supplementary figure asset or trace
+<PROJECT_ROOT>\paper_revision_BMC_20260619\supplementary\figureS2_low18_low36.pdf,figures/supplementary/figureS2_low18_low36.pdf,supplementary figure asset or trace
+<PROJECT_ROOT>\paper_revision_BMC_20260619\supplementary\figureS2_low18_low36.png,figures/supplementary/figureS2_low18_low36.png,supplementary figure asset or trace
+<PROJECT_ROOT>\paper_revision_BMC_20260619\supplementary\figureS3_external_v6.pdf,figures/supplementary/figureS3_external_v6.pdf,supplementary figure asset or trace
+<PROJECT_ROOT>\paper_revision_BMC_20260619\supplementary\figureS3_external_v6.png,figures/supplementary/figureS3_external_v6.png,supplementary figure asset or trace
+<PROJECT_ROOT>\paper_revision_BMC_20260619\supplementary\figureS1_source_trace.json,figures/supplementary/figureS1_source_trace.json,supplementary figure asset or trace
+<PROJECT_ROOT>\paper_revision_BMC_20260619\supplementary\figureS2_source_trace.json,figures/supplementary/figureS2_source_trace.json,supplementary figure asset or trace
+<PROJECT_ROOT>\paper_revision_BMC_20260619\supplementary\figureS3_source_trace.json,figures/supplementary/figureS3_source_trace.json,supplementary figure asset or trace
+<PROJECT_ROOT>\paper_revision_BMC_20260619\tables\table1_main_results.tex,manuscript/tables/table1_main_results.tex,manuscript table or trace
+<PROJECT_ROOT>\paper_revision_BMC_20260619\tables\table2_threshold_sensitivity.tex,manuscript/tables/table2_threshold_sensitivity.tex,manuscript table or trace
+<PROJECT_ROOT>\paper_revision_BMC_20260619\tables\table3_boundary_summary.tex,manuscript/tables/table3_boundary_summary.tex,manuscript table or trace
+<PROJECT_ROOT>\paper_revision_BMC_20260619\tables\table4_or_supp_external_v6.tex,manuscript/tables/table4_or_supp_external_v6.tex,manuscript table or trace
+<PROJECT_ROOT>\paper_revision_BMC_20260619\tables\table1_source_trace.json,manuscript/tables/table1_source_trace.json,manuscript table or trace
+<PROJECT_ROOT>\paper_revision_BMC_20260619\tables\table2_source_trace.json,manuscript/tables/table2_source_trace.json,manuscript table or trace
+<PROJECT_ROOT>\paper_revision_BMC_20260619\tables\table3_source_trace.json,manuscript/tables/table3_source_trace.json,manuscript table or trace
+<PROJECT_ROOT>\paper_revision_BMC_20260619\tables\table4_source_trace.json,manuscript/tables/table4_source_trace.json,manuscript table or trace
+<PROJECT_ROOT>\paper_revision_BMC_20260619\evidence_audit\claim_evidence_matrix.csv,evidence_audit/claim_evidence_matrix.csv,evidence audit file
+<PROJECT_ROOT>\paper_revision_BMC_20260619\evidence_audit\claim_evidence_matrix.md,evidence_audit/claim_evidence_matrix.md,evidence audit file
+<PROJECT_ROOT>\paper_freeze_20260619\results\downstream\protocol_checks\bmc_revision_audit_20260616\source_train_csvs\cls_gct_vs_other_balanced_real.csv,data/manifests/fixed_split_real.csv,fixed split manifest
+<PROJECT_ROOT>\paper_freeze_20260619\results\downstream\protocol_checks\bmc_revision_audit_20260616\source_train_csvs\cls_gct_vs_other_balanced_real_plus_oversample25.csv,data/manifests/fixed_split_real_plus_oversample25.csv,fixed split manifest
+<PROJECT_ROOT>\paper_freeze_20260619\results\downstream\protocol_checks\bmc_revision_audit_20260616\source_train_csvs\cls_gct_vs_other_balanced_real_plus_roi_copypaste25.csv,data/manifests/fixed_split_real_plus_roi_copypaste25.csv,fixed split manifest
+<PROJECT_ROOT>\paper_freeze_20260619\results\downstream\protocol_checks\bmc_revision_audit_20260616\source_train_csvs\cls_gct_vs_other_balanced_real_plus_v4_random25.csv,data/manifests/fixed_split_real_plus_v4_random25.csv,fixed split manifest
+<PROJECT_ROOT>\paper_freeze_20260619\results\downstream\protocol_checks\bmc_revision_audit_20260616\source_train_csvs\cls_gct_vs_other_balanced_real_plus_v4_51.csv,data/manifests/fixed_split_real_plus_v4_51.csv,fixed split manifest
+<PROJECT_ROOT>\paper_freeze_20260619\results\downstream\protocol_checks\bmc_revision_audit_20260616\source_train_csvs\cls_gct_vs_other_balanced_real_plus_v4_inpaint_selected25.csv,data/manifests/fixed_split_real_plus_inpaint_selected25.csv,fixed split manifest
+<PROJECT_ROOT>\paper_freeze_20260619\v4\v4_51_list.csv,data/manifests/v4_51_list.csv,v4-51 synthetic list
+<PROJECT_ROOT>\paper_freeze_20260619\v4\v4_random25_list.csv,data/manifests/v4_random25_list.csv,v4-random25 synthetic list
+<PROJECT_ROOT>\github_release_gct_diffusion_20260620\data\manifests\fixed_split_real_plus_inpaint_selected25.csv,data/manifests/inpaint_selected25_list.csv,derived inpaint-selected25 list
+<PROJECT_ROOT>\paper_freeze_20260619\v4\v4_51_list_source_note.md,data/manifests/v4_51_list_source_note.md,v4-51 list source note
+<PROJECT_ROOT>\paper_freeze_20260619\v4\v4_random25_source_audit.md,data/manifests/v4_random25_source_audit.md,v4-random25 list source audit
+<PROJECT_ROOT>\paper_freeze_20260619\results\downstream\protocol_checks\bmc_revision_audit_20260616\main_results_mean_sd_ci.csv,results/main/main_results_mean_sd_ci.csv,main result summary or trace
+<PROJECT_ROOT>\paper_freeze_20260619\results\downstream\protocol_checks\bmc_revision_audit_20260616\main_results_by_seed.csv,results/main/main_results_by_seed.csv,main result summary or trace
+<PROJECT_ROOT>\paper_freeze_20260619\results\downstream\protocol_checks\bmc_revision_audit_20260616\main_confusion_matrices_by_seed.csv,results/main/main_confusion_matrices_by_seed.csv,main result summary or trace
+<PROJECT_ROOT>\paper_freeze_20260619\results\downstream\protocol_checks\bmc_revision_audit_20260616\main_bootstrap_ci.csv,results/main/main_bootstrap_ci.csv,main result summary or trace
+<PROJECT_ROOT>\paper_freeze_20260619\results\downstream\protocol_checks\bmc_revision_audit_20260616\train_set_class_balance_table.csv,results/main/train_set_class_balance_table.csv,main result summary or trace
+<PROJECT_ROOT>\paper_freeze_20260619\results\downstream\protocol_checks\bmc_revision_audit_20260616\source_train_csv_manifest.csv,results/main/source_train_csv_manifest.csv,main result summary or trace
+<PROJECT_ROOT>\paper_freeze_20260619\results\downstream\protocol_checks\bmc_revision_audit_20260616\result_file_index.csv,results/main/result_file_index.csv,main result summary or trace
+<PROJECT_ROOT>\paper_freeze_20260619\results\downstream\final_results\threshold_calibration_p3_lite_20260603\calibrated_threshold_summary.csv,results/main/threshold_calibration_summary.csv,threshold sensitivity summary
+<PROJECT_ROOT>\paper_freeze_20260619\results\downstream\final_results\threshold_calibration_p3_lite_20260603\calibrated_threshold_per_seed.csv,results/main/threshold_calibration_per_seed.csv,threshold sensitivity by seed
+<PROJECT_ROOT>\paper_freeze_20260619\results\downstream\runs_cls_full512\summary_cls_by_group.csv,results/supplementary/boundary_full_image_summary.csv,boundary or external pilot summary
+<PROJECT_ROOT>\paper_freeze_20260619\results\downstream\runs\summary_by_group_v2.csv,results/supplementary/boundary_segmentation_summary.csv,boundary or external pilot summary
+<PROJECT_ROOT>\paper_freeze_20260619\results\downstream\runs_cls_roi512_low\low_summary_fixed_group.csv,results/supplementary/boundary_low_sample_summary.csv,boundary or external pilot summary
+<PROJECT_ROOT>\paper_freeze_20260619\results\external_pilot_v6\metrics\external_results_summary_case_level.csv,results/supplementary/external_pilot_v6_summary_case_level.csv,boundary or external pilot summary
+<PROJECT_ROOT>\paper_freeze_20260619\results\external_pilot_v6\metrics\external_results_by_seed.csv,results/supplementary/external_pilot_v6_results_by_seed.csv,boundary or external pilot summary
+<PROJECT_ROOT>\paper_freeze_20260619\results\external_pilot_v6\metrics\external_pooling_sensitivity_summary.csv,results/supplementary/external_pilot_v6_pooling_sensitivity_summary.csv,boundary or external pilot summary
+<PROJECT_ROOT>\paper_freeze_20260619\results\downstream\protocol_checks\leakage\split_leakage_check.csv,evidence_audit/protocol_audit/split_leakage_check.csv,leakage audit
+<PROJECT_ROOT>\paper_freeze_20260619\results\downstream\protocol_checks\leakage\synthetic_valtest_leakage.csv,evidence_audit/protocol_audit/synthetic_valtest_leakage.csv,leakage audit
+<PROJECT_ROOT>\paper_freeze_20260619\results\downstream\protocol_checks\leakage\synthetic_parent_not_train.csv,evidence_audit/protocol_audit/synthetic_parent_not_train.csv,leakage audit
+<PROJECT_ROOT>\paper_freeze_20260619\results\downstream\protocol_checks\leakage\missing_parent_id_rows.csv,evidence_audit/protocol_audit/missing_parent_id_rows.csv,leakage audit
+<PROJECT_ROOT>\paper_freeze_20260619\audit\bmc_revision_audit_summary.md,evidence_audit/protocol_audit/bmc_revision_audit_summary.md,protocol audit
+<PROJECT_ROOT>\paper_freeze_20260619\audit\bmc_reproducibility_manifest.md,evidence_audit/protocol_audit/bmc_reproducibility_manifest.md,protocol audit
+<PROJECT_ROOT>\paper_freeze_20260619\audit\reweighting_audit.md,evidence_audit/protocol_audit/reweighting_audit.md,protocol audit
+<PROJECT_ROOT>\paper_freeze_20260619\audit\claim_tripodai_internal_checklist.md,evidence_audit/protocol_audit/claim_tripodai_internal_checklist.md,protocol audit
+<PROJECT_ROOT>\paper_freeze_20260619\results\downstream\protocol_checks\bmc_revision_audit_20260616\experiment_config_index.csv,configs/experiment_config_index.csv,configuration index
+<PROJECT_ROOT>\paper_freeze_20260619\manifest_scope_note.md,evidence_audit/manifest_scope_note.md,manifest note
+<PROJECT_ROOT>\paper_freeze_20260619\file_manifest.csv,evidence_audit/freeze_file_manifest_sanitized.csv,sanitized freeze file manifest
+<PROJECT_ROOT>\paper_freeze_20260619\sha256_manifest.txt,evidence_audit/freeze_sha256_manifest_sanitized.txt,sanitized freeze checksum manifest

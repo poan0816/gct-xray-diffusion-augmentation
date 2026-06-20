@@ -1,0 +1,4 @@
+source,destination,reason
+<PROJECT_ROOT>\paper_revision_BMC_20260619\evidence_audit\final_figure_table_traceability.csv,evidence_audit/final_figure_table_traceability.csv,evidence audit file
+<PROJECT_ROOT>\paper_revision_BMC_20260619\evidence_audit\final_figure_table_traceability.md,evidence_audit/final_figure_table_traceability.md,evidence audit file
+<PROJECT_ROOT>\paper_revision_BMC_20260619\evidence_audit\untraced_numbers_report.md,evidence_audit/untraced_numbers_report.md,evidence audit file

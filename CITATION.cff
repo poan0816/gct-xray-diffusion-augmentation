@@ -1,0 +1,7 @@
+cff-version: 1.2.0
+title: Structure-constrained diffusion augmentation for small-sample GCT X-ray ROI classification
+authors:
+  - family-names: PY
+message: If you use this repository, please cite the accompanying manuscript.
+year: 2026
+license: MIT

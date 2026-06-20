@@ -1,0 +1,40 @@
+{
+  "generated_at_utc": "2026-06-19T11:38:56.094599+00:00",
+  "script": "D:\\GCT_Project\\paper_revision_BMC_20260619\\figures\\figure1_make_workflow.py",
+  "project_root": "D:\\GCT_Project",
+  "freeze_dir": "D:\\GCT_Project\\paper_freeze_20260619",
+  "source_files": [
+    {
+      "path": "full_paper_zh_BMC_revised_20260619.md",
+      "absolute_path": "D:\\GCT_Project\\paper_freeze_20260619\\full_paper_zh_BMC_revised_20260619.md",
+      "sha256": "d8debef94c26f062a57992860a5f7f51e026ea16deec4329cc4230e340fefd6f",
+      "fields_used": [
+        "Methods workflow text"
+      ],
+      "filters": "workflow concepts"
+    },
+    {
+      "path": "file_manifest.csv",
+      "absolute_path": "D:\\GCT_Project\\paper_freeze_20260619\\file_manifest.csv",
+      "sha256": "2310efcc2184d9baefc003f21ebc7b8793e2519147812000809dd909364d296c",
+      "fields_used": [
+        "relative_path",
+        "sha256"
+      ],
+      "filters": "freeze evidence inventory"
+    }
+  ],
+  "filters": {
+    "figure": "workflow",
+    "mermaid_draft": "figure1_workflow_draft.mmd"
+  },
+  "outputs": {
+    "pdf": "D:\\GCT_Project\\paper_revision_BMC_20260619\\figures\\figure1_workflow.pdf",
+    "svg": "D:\\GCT_Project\\paper_revision_BMC_20260619\\figures\\figure1_workflow.svg",
+    "png_preview": "D:\\GCT_Project\\paper_revision_BMC_20260619\\figures\\figure1_workflow.png",
+    "script": "D:\\GCT_Project\\paper_revision_BMC_20260619\\figures\\figure1_make_workflow.py"
+  },
+  "notes": [
+    "Mermaid was used as a workflow draft; final PDF/SVG/PNG were exported with matplotlib."
+  ]
+}

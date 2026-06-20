@@ -1,0 +1,34 @@
+{
+  "generated_at_utc": "2026-06-19T11:38:59.237414+00:00",
+  "script": "D:\\GCT_Project\\paper_revision_BMC_20260619\\supplementary\\figureS1_make_segmentation.py",
+  "project_root": "D:\\GCT_Project",
+  "freeze_dir": "D:\\GCT_Project\\paper_freeze_20260619",
+  "source_files": [
+    {
+      "path": "results/downstream/runs/summary_by_group_v2.csv",
+      "absolute_path": "D:\\GCT_Project\\paper_freeze_20260619\\results\\downstream\\runs\\summary_by_group_v2.csv",
+      "sha256": "5739a2d0010bfdbe3b2b1a3b32c1f62e0f91fcb88d0e6154139320f506f9ad90",
+      "fields_used": [
+        "method",
+        "dice_mean",
+        "dice_std",
+        "iou_mean",
+        "iou_std",
+        "precision",
+        "precision.1",
+        "recall",
+        "recall.1",
+        "loss",
+        "loss.1"
+      ],
+      "filters": "all segmentation methods"
+    }
+  ],
+  "filters": {},
+  "outputs": {
+    "pdf": "D:\\GCT_Project\\paper_revision_BMC_20260619\\supplementary\\figureS1_segmentation.pdf",
+    "png_preview": "D:\\GCT_Project\\paper_revision_BMC_20260619\\supplementary\\figureS1_segmentation.png",
+    "script": "D:\\GCT_Project\\paper_revision_BMC_20260619\\supplementary\\figureS1_make_segmentation.py"
+  },
+  "notes": []
+}

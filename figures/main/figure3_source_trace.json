@@ -1,0 +1,44 @@
+{
+  "generated_at_utc": "2026-06-19T11:38:57.554183+00:00",
+  "script": "D:\\GCT_Project\\paper_revision_BMC_20260619\\figures\\figure3_make_metric_divergence.py",
+  "project_root": "D:\\GCT_Project",
+  "freeze_dir": "D:\\GCT_Project\\paper_freeze_20260619",
+  "source_files": [
+    {
+      "path": "results/downstream/protocol_checks/bmc_revision_audit_20260616/main_results_mean_sd_ci.csv",
+      "absolute_path": "D:\\GCT_Project\\paper_freeze_20260619\\results\\downstream\\protocol_checks\\bmc_revision_audit_20260616\\main_results_mean_sd_ci.csv",
+      "sha256": "cbed377ce7bab8204f5e890ac8601b358db4e2c90564f75e361617a48e5536d8",
+      "fields_used": [
+        "group",
+        "metric",
+        "mean"
+      ],
+      "filters": "ranked within metric across main methods"
+    }
+  ],
+  "filters": {
+    "metrics": [
+      "roc_auc",
+      "pr_auc",
+      "f1",
+      "sensitivity"
+    ],
+    "methods": [
+      "Real",
+      "StrongAug",
+      "Oversample25",
+      "ROI-CopyPaste25",
+      "v4-random25",
+      "v4-51",
+      "inpaint-selected25"
+    ]
+  },
+  "outputs": {
+    "pdf": "D:\\GCT_Project\\paper_revision_BMC_20260619\\figures\\figure3_metric_divergence.pdf",
+    "png_preview": "D:\\GCT_Project\\paper_revision_BMC_20260619\\figures\\figure3_metric_divergence.png",
+    "script": "D:\\GCT_Project\\paper_revision_BMC_20260619\\figures\\figure3_make_metric_divergence.py"
+  },
+  "notes": [
+    "Ranks are computed from frozen mean values and are not statistical tests."
+  ]
+}

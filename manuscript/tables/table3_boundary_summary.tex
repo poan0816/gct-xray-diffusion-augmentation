@@ -1,0 +1,16 @@
+\begin{table}[htbp]
+\centering
+\caption{Boundary evidence summary.}
+\label{tab:boundary-summary}
+\small
+\begin{tabular}{p{0.23\linewidth}p{0.38\linewidth}p{0.30\linewidth}}
+\toprule
+Analysis & Main observation & Interpretation \\
+\midrule
+Full image vs ROI crop & Full-image summaries were weaker than ROI-crop summaries for the main comparison. & ROI crop is a key premise of the reported signal. \\
+Segmentation & Real and v4-B Dice/IoU were similar. & Classification ranking gains should not be extrapolated to segmentation. \\
+low18/low36 & low18 showed higher v4 ROC-AUC but lower F1; low36 did not show a stable v4 advantage. & No monotonic low-sample benefit claim is supported. \\
+External v6 pilot & ROC-AUC/PR-AUC values were near random for the external pilot. & This is a generalization boundary, not validation success. \\
+\bottomrule
+\end{tabular}
+\end{table}

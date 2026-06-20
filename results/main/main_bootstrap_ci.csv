@@ -1,0 +1,169 @@
+ci_level,group,seed,metric,point_estimate,bootstrap_ci_low,bootstrap_ci_high,n_boot_requested,n_boot_valid,bootstrap_unit
+seed,Real,42,roc_auc,0.6900000000000001,0.42424242424242425,0.91,10000,10000,image-level TEST rows resampled within seed
+seed,Real,42,pr_auc,0.7778064041221935,0.5248365125777407,0.9458371913580246,10000,10000,image-level TEST rows resampled within seed
+seed,Real,42,accuracy,0.65,0.45,0.85,10000,10000,image-level TEST rows resampled within seed
+seed,Real,42,f1,0.5882352941176471,0.25,0.8235294117647058,10000,10000,image-level TEST rows resampled within seed
+seed,Real,42,sensitivity,0.5,0.18181818181818182,0.8181818181818182,10000,10000,image-level TEST rows resampled within seed
+seed,Real,42,specificity,0.8,0.5,1.0,10000,10000,image-level TEST rows resampled within seed
+seed,Real,123,roc_auc,0.8799999999999999,0.6875,1.0,10000,10000,image-level TEST rows resampled within seed
+seed,Real,123,pr_auc,0.9073260073260073,0.7348484848484849,1.0,10000,10000,image-level TEST rows resampled within seed
+seed,Real,123,accuracy,0.8,0.6,0.95,10000,10000,image-level TEST rows resampled within seed
+seed,Real,123,f1,0.7777777777777778,0.5,0.9523809523809523,10000,10000,image-level TEST rows resampled within seed
+seed,Real,123,sensitivity,0.7,0.375,1.0,10000,10000,image-level TEST rows resampled within seed
+seed,Real,123,specificity,0.9,0.6666666666666666,1.0,10000,10000,image-level TEST rows resampled within seed
+seed,Real,3407,roc_auc,0.8300000000000002,0.6043956043956044,0.99,10000,10000,image-level TEST rows resampled within seed
+seed,Real,3407,pr_auc,0.8735731373889267,0.6707367376775272,0.9952380952380953,10000,10000,image-level TEST rows resampled within seed
+seed,Real,3407,accuracy,0.75,0.55,0.9,10000,10000,image-level TEST rows resampled within seed
+seed,Real,3407,f1,0.7058823529411765,0.4,0.9166666666666666,10000,10000,image-level TEST rows resampled within seed
+seed,Real,3407,sensitivity,0.6,0.2857142857142857,0.8891666666666626,10000,10000,image-level TEST rows resampled within seed
+seed,Real,3407,specificity,0.9,0.6666666666666666,1.0,10000,10000,image-level TEST rows resampled within seed
+seed,StrongAug,42,roc_auc,0.76,0.5,0.96875,10000,10000,image-level TEST rows resampled within seed
+seed,StrongAug,42,pr_auc,0.8429166666666666,0.6286309523809523,0.9754901960784312,10000,10000,image-level TEST rows resampled within seed
+seed,StrongAug,42,accuracy,0.75,0.55,0.9,10000,10000,image-level TEST rows resampled within seed
+seed,StrongAug,42,f1,0.7058823529411765,0.4,0.9090909090909091,10000,10000,image-level TEST rows resampled within seed
+seed,StrongAug,42,sensitivity,0.6,0.2727272727272727,0.8888888888888888,10000,10000,image-level TEST rows resampled within seed
+seed,StrongAug,42,specificity,0.9,0.6666666666666666,1.0,10000,10000,image-level TEST rows resampled within seed
+seed,StrongAug,123,roc_auc,0.8999999999999999,0.7373737373737373,1.0,10000,10000,image-level TEST rows resampled within seed
+seed,StrongAug,123,pr_auc,0.9139285714285713,0.75,1.0,10000,10000,image-level TEST rows resampled within seed
+seed,StrongAug,123,accuracy,0.75,0.55,0.9,10000,10000,image-level TEST rows resampled within seed
+seed,StrongAug,123,f1,0.7619047619047619,0.5,0.9333333333333333,10000,10000,image-level TEST rows resampled within seed
+seed,StrongAug,123,sensitivity,0.8,0.5,1.0,10000,10000,image-level TEST rows resampled within seed
+seed,StrongAug,123,specificity,0.7,0.38461538461538464,1.0,10000,10000,image-level TEST rows resampled within seed
+seed,StrongAug,3407,roc_auc,0.8200000000000001,0.5824175824175825,1.0,10000,10000,image-level TEST rows resampled within seed
+seed,StrongAug,3407,pr_auc,0.8801315789473684,0.6821318922305764,1.0,10000,10000,image-level TEST rows resampled within seed
+seed,StrongAug,3407,accuracy,0.8,0.6,0.95,10000,10000,image-level TEST rows resampled within seed
+seed,StrongAug,3407,f1,0.75,0.42857142857142855,0.9473684210526315,10000,10000,image-level TEST rows resampled within seed
+seed,StrongAug,3407,sensitivity,0.6,0.2727272727272727,0.9,10000,10000,image-level TEST rows resampled within seed
+seed,StrongAug,3407,specificity,1.0,1.0,1.0,10000,10000,image-level TEST rows resampled within seed
+seed,Oversample25,42,roc_auc,0.83,0.6041666666666666,0.98,10000,10000,image-level TEST rows resampled within seed
+seed,Oversample25,42,pr_auc,0.8732828282828282,0.6698333916900094,0.9861111111111112,10000,10000,image-level TEST rows resampled within seed
+seed,Oversample25,42,accuracy,0.8,0.6,0.95,10000,10000,image-level TEST rows resampled within seed
+seed,Oversample25,42,f1,0.8181818181818182,0.5882352941176471,0.96,10000,10000,image-level TEST rows resampled within seed
+seed,Oversample25,42,sensitivity,0.9,0.6666666666666666,1.0,10000,10000,image-level TEST rows resampled within seed
+seed,Oversample25,42,specificity,0.7,0.38461538461538464,1.0,10000,10000,image-level TEST rows resampled within seed
+seed,Oversample25,123,roc_auc,0.89,0.7142857142857143,1.0,10000,10000,image-level TEST rows resampled within seed
+seed,Oversample25,123,pr_auc,0.9174999999999999,0.7569444444444444,1.0,10000,10000,image-level TEST rows resampled within seed
+seed,Oversample25,123,accuracy,0.8,0.6,0.95,10000,10000,image-level TEST rows resampled within seed
+seed,Oversample25,123,f1,0.7777777777777778,0.5,0.9523809523809523,10000,10000,image-level TEST rows resampled within seed
+seed,Oversample25,123,sensitivity,0.7,0.4,1.0,10000,10000,image-level TEST rows resampled within seed
+seed,Oversample25,123,specificity,0.9,0.6666666666666666,1.0,10000,10000,image-level TEST rows resampled within seed
+seed,Oversample25,3407,roc_auc,0.8099999999999999,0.5934065934065934,0.97,10000,10000,image-level TEST rows resampled within seed
+seed,Oversample25,3407,pr_auc,0.8474987430869784,0.6322477155197743,0.9791746794871793,10000,10000,image-level TEST rows resampled within seed
+seed,Oversample25,3407,accuracy,0.75,0.55,0.95,10000,10000,image-level TEST rows resampled within seed
+seed,Oversample25,3407,f1,0.7368421052631579,0.46153846153846156,0.9230769230769231,10000,10000,image-level TEST rows resampled within seed
+seed,Oversample25,3407,sensitivity,0.7,0.4,1.0,10000,10000,image-level TEST rows resampled within seed
+seed,Oversample25,3407,specificity,0.8,0.5,1.0,10000,10000,image-level TEST rows resampled within seed
+seed,ROI-CopyPaste25,42,roc_auc,0.8200000000000001,0.6,0.9791666666666666,10000,10000,image-level TEST rows resampled within seed
+seed,ROI-CopyPaste25,42,pr_auc,0.8333866133866134,0.6046961805555556,0.9841597796143251,10000,10000,image-level TEST rows resampled within seed
+seed,ROI-CopyPaste25,42,accuracy,0.7,0.5,0.9,10000,10000,image-level TEST rows resampled within seed
+seed,ROI-CopyPaste25,42,f1,0.7,0.42105263157894735,0.8888888888888888,10000,10000,image-level TEST rows resampled within seed
+seed,ROI-CopyPaste25,42,sensitivity,0.7,0.375,1.0,10000,10000,image-level TEST rows resampled within seed
+seed,ROI-CopyPaste25,42,specificity,0.7,0.4,1.0,10000,10000,image-level TEST rows resampled within seed
+seed,ROI-CopyPaste25,123,roc_auc,0.87,0.68,1.0,10000,10000,image-level TEST rows resampled within seed
+seed,ROI-CopyPaste25,123,pr_auc,0.8936752136752136,0.7075363756613756,1.0,10000,10000,image-level TEST rows resampled within seed
+seed,ROI-CopyPaste25,123,accuracy,0.75,0.55,0.95,10000,10000,image-level TEST rows resampled within seed
+seed,ROI-CopyPaste25,123,f1,0.7619047619047619,0.5,0.9375,10000,10000,image-level TEST rows resampled within seed
+seed,ROI-CopyPaste25,123,sensitivity,0.8,0.5,1.0,10000,10000,image-level TEST rows resampled within seed
+seed,ROI-CopyPaste25,123,specificity,0.7,0.38461538461538464,1.0,10000,10000,image-level TEST rows resampled within seed
+seed,ROI-CopyPaste25,3407,roc_auc,0.8200000000000001,0.5959595959595959,0.978021978021978,10000,10000,image-level TEST rows resampled within seed
+seed,ROI-CopyPaste25,3407,pr_auc,0.8349450549450549,0.5956349206349205,0.9855803571428572,10000,10000,image-level TEST rows resampled within seed
+seed,ROI-CopyPaste25,3407,accuracy,0.8,0.6,0.95,10000,10000,image-level TEST rows resampled within seed
+seed,ROI-CopyPaste25,3407,f1,0.7777777777777778,0.5,0.9523809523809523,10000,10000,image-level TEST rows resampled within seed
+seed,ROI-CopyPaste25,3407,sensitivity,0.7,0.4,1.0,10000,10000,image-level TEST rows resampled within seed
+seed,ROI-CopyPaste25,3407,specificity,0.9,0.6666666666666666,1.0,10000,10000,image-level TEST rows resampled within seed
+seed,v4-random25,42,roc_auc,0.89,0.71,1.0,10000,10000,image-level TEST rows resampled within seed
+seed,v4-random25,42,pr_auc,0.9133866133866132,0.7482142857142857,1.0,10000,10000,image-level TEST rows resampled within seed
+seed,v4-random25,42,accuracy,0.75,0.55,0.9,10000,10000,image-level TEST rows resampled within seed
+seed,v4-random25,42,f1,0.7368421052631579,0.46153846153846156,0.9230769230769231,10000,10000,image-level TEST rows resampled within seed
+seed,v4-random25,42,sensitivity,0.7,0.4,1.0,10000,10000,image-level TEST rows resampled within seed
+seed,v4-random25,42,specificity,0.8,0.5,1.0,10000,10000,image-level TEST rows resampled within seed
+seed,v4-random25,123,roc_auc,0.8200000000000001,0.6,0.9797979797979798,10000,10000,image-level TEST rows resampled within seed
+seed,v4-random25,123,pr_auc,0.8629901960784313,0.6587294625452521,0.9855769230769231,10000,10000,image-level TEST rows resampled within seed
+seed,v4-random25,123,accuracy,0.75,0.55,0.9,10000,10000,image-level TEST rows resampled within seed
+seed,v4-random25,123,f1,0.7368421052631579,0.46153846153846156,0.9230769230769231,10000,10000,image-level TEST rows resampled within seed
+seed,v4-random25,123,sensitivity,0.7,0.4,1.0,10000,10000,image-level TEST rows resampled within seed
+seed,v4-random25,123,specificity,0.8,0.5,1.0,10000,10000,image-level TEST rows resampled within seed
+seed,v4-random25,3407,roc_auc,0.78,0.5384615384615384,0.9595959595959596,10000,10000,image-level TEST rows resampled within seed
+seed,v4-random25,3407,pr_auc,0.8241369741369741,0.5870117933537052,0.9714285714285714,10000,10000,image-level TEST rows resampled within seed
+seed,v4-random25,3407,accuracy,0.7,0.5,0.9,10000,10000,image-level TEST rows resampled within seed
+seed,v4-random25,3407,f1,0.625,0.26666666666666666,0.8571428571428571,10000,10000,image-level TEST rows resampled within seed
+seed,v4-random25,3407,sensitivity,0.5,0.16666666666666666,0.8,10000,10000,image-level TEST rows resampled within seed
+seed,v4-random25,3407,specificity,0.9,0.6666666666666666,1.0,10000,10000,image-level TEST rows resampled within seed
+seed,v4-51,42,roc_auc,0.8400000000000001,0.6161616161616161,0.9895833333333334,10000,10000,image-level TEST rows resampled within seed
+seed,v4-51,42,pr_auc,0.8799908424908424,0.6857142857142857,0.990909090909091,10000,10000,image-level TEST rows resampled within seed
+seed,v4-51,42,accuracy,0.7,0.5,0.9,10000,10000,image-level TEST rows resampled within seed
+seed,v4-51,42,f1,0.7,0.42105263157894735,0.8888888888888888,10000,10000,image-level TEST rows resampled within seed
+seed,v4-51,42,sensitivity,0.7,0.4,1.0,10000,10000,image-level TEST rows resampled within seed
+seed,v4-51,42,specificity,0.7,0.4,1.0,10000,10000,image-level TEST rows resampled within seed
+seed,v4-51,123,roc_auc,0.86,0.65625,1.0,10000,10000,image-level TEST rows resampled within seed
+seed,v4-51,123,pr_auc,0.8926587301587301,0.7058069364109281,1.0,10000,10000,image-level TEST rows resampled within seed
+seed,v4-51,123,accuracy,0.75,0.55,0.95,10000,10000,image-level TEST rows resampled within seed
+seed,v4-51,123,f1,0.7058823529411765,0.4,0.9166666666666666,10000,10000,image-level TEST rows resampled within seed
+seed,v4-51,123,sensitivity,0.6,0.2727272727272727,0.9,10000,10000,image-level TEST rows resampled within seed
+seed,v4-51,123,specificity,0.9,0.6666666666666666,1.0,10000,10000,image-level TEST rows resampled within seed
+seed,v4-51,3407,roc_auc,0.86,0.6354166666666666,1.0,10000,10000,image-level TEST rows resampled within seed
+seed,v4-51,3407,pr_auc,0.9155555555555556,0.7412698412698413,1.0,10000,10000,image-level TEST rows resampled within seed
+seed,v4-51,3407,accuracy,0.8,0.6,0.95,10000,10000,image-level TEST rows resampled within seed
+seed,v4-51,3407,f1,0.8,0.5555555555555556,0.9565217391304348,10000,10000,image-level TEST rows resampled within seed
+seed,v4-51,3407,sensitivity,0.8,0.5,1.0,10000,10000,image-level TEST rows resampled within seed
+seed,v4-51,3407,specificity,0.8,0.5,1.0,10000,10000,image-level TEST rows resampled within seed
+seed,inpaint-selected25,42,roc_auc,0.8300000000000001,0.6060606060606061,0.99,10000,10000,image-level TEST rows resampled within seed
+seed,inpaint-selected25,42,pr_auc,0.8789529914529913,0.6828210678210678,0.9935897435897436,10000,10000,image-level TEST rows resampled within seed
+seed,inpaint-selected25,42,accuracy,0.75,0.55,0.95,10000,10000,image-level TEST rows resampled within seed
+seed,inpaint-selected25,42,f1,0.7058823529411765,0.4,0.9166666666666666,10000,10000,image-level TEST rows resampled within seed
+seed,inpaint-selected25,42,sensitivity,0.6,0.2857142857142857,0.9,10000,10000,image-level TEST rows resampled within seed
+seed,inpaint-selected25,42,specificity,0.9,0.6666666666666666,1.0,10000,10000,image-level TEST rows resampled within seed
+seed,inpaint-selected25,123,roc_auc,0.88,0.696969696969697,1.0,10000,10000,image-level TEST rows resampled within seed
+seed,inpaint-selected25,123,pr_auc,0.8975324675324675,0.7095228091236494,1.0,10000,10000,image-level TEST rows resampled within seed
+seed,inpaint-selected25,123,accuracy,0.75,0.55,0.9,10000,10000,image-level TEST rows resampled within seed
+seed,inpaint-selected25,123,f1,0.7368421052631579,0.4444444444444444,0.9230769230769231,10000,10000,image-level TEST rows resampled within seed
+seed,inpaint-selected25,123,sensitivity,0.7,0.38461538461538464,1.0,10000,10000,image-level TEST rows resampled within seed
+seed,inpaint-selected25,123,specificity,0.8,0.5,1.0,10000,10000,image-level TEST rows resampled within seed
+seed,inpaint-selected25,3407,roc_auc,0.8500000000000001,0.64,1.0,10000,10000,image-level TEST rows resampled within seed
+seed,inpaint-selected25,3407,pr_auc,0.8674671080553433,0.6486550245098038,1.0,10000,10000,image-level TEST rows resampled within seed
+seed,inpaint-selected25,3407,accuracy,0.75,0.55,0.9,10000,10000,image-level TEST rows resampled within seed
+seed,inpaint-selected25,3407,f1,0.7058823529411765,0.4,0.9090909090909091,10000,10000,image-level TEST rows resampled within seed
+seed,inpaint-selected25,3407,sensitivity,0.6,0.2727272727272727,0.8888888888888888,10000,10000,image-level TEST rows resampled within seed
+seed,inpaint-selected25,3407,specificity,0.9,0.6666666666666666,1.0,10000,10000,image-level TEST rows resampled within seed
+method_mean,Real,,roc_auc,0.8033333333333333,0.6726577230639731,0.906127946127946,10000,10000,"image-level TEST rows resampled within each seed, then averaged across seeds"
+method_mean,Real,,pr_auc,0.8538822417692385,0.7415745293728843,0.9392953325120899,10000,10000,"image-level TEST rows resampled within each seed, then averaged across seeds"
+method_mean,Real,,accuracy,0.7333333333333334,0.6166666666666667,0.8333333333333334,10000,10000,"image-level TEST rows resampled within each seed, then averaged across seeds"
+method_mean,Real,,f1,0.6906318082788672,0.5142757936507936,0.815669934640523,10000,10000,"image-level TEST rows resampled within each seed, then averaged across seeds"
+method_mean,Real,,sensitivity,0.6,0.4185185185185185,0.7749305555555556,10000,10000,"image-level TEST rows resampled within each seed, then averaged across seeds"
+method_mean,Real,,specificity,0.8666666658,0.7301587301587302,0.9722222222222222,10000,10000,"image-level TEST rows resampled within each seed, then averaged across seeds"
+method_mean,StrongAug,,roc_auc,0.8266666666666667,0.7002792346542347,0.9297348484848484,10000,10000,"image-level TEST rows resampled within each seed, then averaged across seeds"
+method_mean,StrongAug,,pr_auc,0.8789922723475354,0.7750571000462918,0.9530437305069658,10000,10000,"image-level TEST rows resampled within each seed, then averaged across seeds"
+method_mean,StrongAug,,accuracy,0.7666666666666666,0.65,0.8666666666666667,10000,10000,"image-level TEST rows resampled within each seed, then averaged across seeds"
+method_mean,StrongAug,,f1,0.7392623716153128,0.5721420790538438,0.8541215395801308,10000,10000,"image-level TEST rows resampled within each seed, then averaged across seeds"
+method_mean,StrongAug,,sensitivity,0.6666666666666666,0.49007936507936506,0.8333333333333334,10000,10000,"image-level TEST rows resampled within each seed, then averaged across seeds"
+method_mean,StrongAug,,specificity,0.8666666658,0.7428571428571429,0.9696969696969697,10000,10000,"image-level TEST rows resampled within each seed, then averaged across seeds"
+method_mean,Oversample25,,roc_auc,0.8433333333333333,0.7298220806970807,0.9352471325651474,10000,10000,"image-level TEST rows resampled within each seed, then averaged across seeds"
+method_mean,Oversample25,,pr_auc,0.8794271904566022,0.7779098070303119,0.9547255350707148,10000,10000,"image-level TEST rows resampled within each seed, then averaged across seeds"
+method_mean,Oversample25,,accuracy,0.7833333333333333,0.6666666666666666,0.8833333333333333,10000,10000,"image-level TEST rows resampled within each seed, then averaged across seeds"
+method_mean,Oversample25,,f1,0.7776005670742513,0.6307673395445135,0.8790519480519479,10000,10000,"image-level TEST rows resampled within each seed, then averaged across seeds"
+method_mean,Oversample25,,sensitivity,0.7666666666666666,0.611111111111111,0.9090909090909092,10000,10000,"image-level TEST rows resampled within each seed, then averaged across seeds"
+method_mean,Oversample25,,specificity,0.7999999992000001,0.6416666666666667,0.9333333333333332,10000,10000,"image-level TEST rows resampled within each seed, then averaged across seeds"
+method_mean,ROI-CopyPaste25,,roc_auc,0.8366666666666666,0.7193040674603175,0.9324507228882228,10000,10000,"image-level TEST rows resampled within each seed, then averaged across seeds"
+method_mean,ROI-CopyPaste25,,pr_auc,0.854002294002294,0.7388647386564053,0.9475858470581217,10000,10000,"image-level TEST rows resampled within each seed, then averaged across seeds"
+method_mean,ROI-CopyPaste25,,accuracy,0.75,0.6333333333333333,0.85,10000,10000,"image-level TEST rows resampled within each seed, then averaged across seeds"
+method_mean,ROI-CopyPaste25,,f1,0.7465608465608465,0.5920745920745921,0.8570767195767196,10000,10000,"image-level TEST rows resampled within each seed, then averaged across seeds"
+method_mean,ROI-CopyPaste25,,sensitivity,0.7333333333333334,0.5666666666666667,0.8916666666666666,10000,10000,"image-level TEST rows resampled within each seed, then averaged across seeds"
+method_mean,ROI-CopyPaste25,,specificity,0.7666666658999999,0.6111111111111112,0.9090909090909092,10000,10000,"image-level TEST rows resampled within each seed, then averaged across seeds"
+method_mean,v4-random25,,roc_auc,0.8300000000000001,0.7150130968568469,0.9264662247474746,10000,10000,"image-level TEST rows resampled within each seed, then averaged across seeds"
+method_mean,v4-random25,,pr_auc,0.8668379278673396,0.7597776729491126,0.9490562077103568,10000,10000,"image-level TEST rows resampled within each seed, then averaged across seeds"
+method_mean,v4-random25,,accuracy,0.7333333333333334,0.6166666666666667,0.8333333333333334,10000,10000,"image-level TEST rows resampled within each seed, then averaged across seeds"
+method_mean,v4-random25,,f1,0.6995614035087719,0.5247720797720798,0.824260185843979,10000,10000,"image-level TEST rows resampled within each seed, then averaged across seeds"
+method_mean,v4-random25,,sensitivity,0.6333333333333333,0.454527972027972,0.8009259259259259,10000,10000,"image-level TEST rows resampled within each seed, then averaged across seeds"
+method_mean,v4-random25,,specificity,0.8333333325,0.6898059116809117,0.9583333333333334,10000,10000,"image-level TEST rows resampled within each seed, then averaged across seeds"
+method_mean,v4-51,,roc_auc,0.8533333333333334,0.7339506222943722,0.9491817129629629,10000,10000,"image-level TEST rows resampled within each seed, then averaged across seeds"
+method_mean,v4-51,,pr_auc,0.8960683760683761,0.7969164845732183,0.9664439903420167,10000,10000,"image-level TEST rows resampled within each seed, then averaged across seeds"
+method_mean,v4-51,,accuracy,0.75,0.6333333333333333,0.85,10000,10000,"image-level TEST rows resampled within each seed, then averaged across seeds"
+method_mean,v4-51,,f1,0.7352941176470589,0.5729693412452701,0.8468554761705062,10000,10000,"image-level TEST rows resampled within each seed, then averaged across seeds"
+method_mean,v4-51,,sensitivity,0.6999999999999998,0.5269339225589226,0.8611111111111112,10000,10000,"image-level TEST rows resampled within each seed, then averaged across seeds"
+method_mean,v4-51,,specificity,0.7999999992000001,0.6495629370629371,0.9333333333333332,10000,10000,"image-level TEST rows resampled within each seed, then averaged across seeds"
+method_mean,inpaint-selected25,,roc_auc,0.8533333333333334,0.7417627511377511,0.9452151274651275,10000,10000,"image-level TEST rows resampled within each seed, then averaged across seeds"
+method_mean,inpaint-selected25,,pr_auc,0.8813175223469342,0.7770960937461519,0.9599482285144051,10000,10000,"image-level TEST rows resampled within each seed, then averaged across seeds"
+method_mean,inpaint-selected25,,accuracy,0.75,0.6333333333333333,0.85,10000,10000,"image-level TEST rows resampled within each seed, then averaged across seeds"
+method_mean,inpaint-selected25,,f1,0.7162022703818369,0.5420437405731523,0.8368311878180299,10000,10000,"image-level TEST rows resampled within each seed, then averaged across seeds"
+method_mean,inpaint-selected25,,sensitivity,0.6333333333333333,0.45,0.8055555555555555,10000,10000,"image-level TEST rows resampled within each seed, then averaged across seeds"
+method_mean,inpaint-selected25,,specificity,0.8666666658,0.7333333333333333,0.9722222222222222,10000,10000,"image-level TEST rows resampled within each seed, then averaged across seeds"

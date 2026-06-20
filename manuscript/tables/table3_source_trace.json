@@ -1,0 +1,57 @@
+{
+  "generated_at_utc": "2026-06-19T11:39:00.212627+00:00",
+  "script": "D:\\GCT_Project\\tools\\build_bmc_revision_package_20260619.py",
+  "project_root": "D:\\GCT_Project",
+  "freeze_dir": "D:\\GCT_Project\\paper_freeze_20260619",
+  "source_files": [
+    {
+      "path": "results/downstream/runs_cls_full512/summary_cls_by_group.csv",
+      "absolute_path": "D:\\GCT_Project\\paper_freeze_20260619\\results\\downstream\\runs_cls_full512\\summary_cls_by_group.csv",
+      "sha256": "3bf6454946bc048c18ccf24ead5888da4cb6b960abcc41dbddefb44074045964",
+      "fields_used": [
+        "group",
+        "roc_auc_mean",
+        "f1_mean"
+      ],
+      "filters": ""
+    },
+    {
+      "path": "results/downstream/runs/summary_by_group_v2.csv",
+      "absolute_path": "D:\\GCT_Project\\paper_freeze_20260619\\results\\downstream\\runs\\summary_by_group_v2.csv",
+      "sha256": "5739a2d0010bfdbe3b2b1a3b32c1f62e0f91fcb88d0e6154139320f506f9ad90",
+      "fields_used": [
+        "dice",
+        "iou"
+      ],
+      "filters": ""
+    },
+    {
+      "path": "results/downstream/runs_cls_roi512_low/low_summary_fixed_group.csv",
+      "absolute_path": "D:\\GCT_Project\\paper_freeze_20260619\\results\\downstream\\runs_cls_roi512_low\\low_summary_fixed_group.csv",
+      "sha256": "eb9c3d564d931ed795db6730aeb77231736deccdaac7bdda8e51fb3559ebba26",
+      "fields_used": [
+        "level",
+        "method",
+        "roc_auc",
+        "f1"
+      ],
+      "filters": ""
+    },
+    {
+      "path": "results/external_pilot_v6/metrics/external_results_summary_case_level.csv",
+      "absolute_path": "D:\\GCT_Project\\paper_freeze_20260619\\results\\external_pilot_v6\\metrics\\external_results_summary_case_level.csv",
+      "sha256": "a48aa04057a4a124712de04e29a693aa62254ed02fa0d6b7949d506e2bee634a",
+      "fields_used": [
+        "method",
+        "roc_auc_mean",
+        "pr_auc_mean"
+      ],
+      "filters": ""
+    }
+  ],
+  "filters": {},
+  "outputs": {
+    "tex": "D:\\GCT_Project\\paper_revision_BMC_20260619\\tables\\table3_boundary_summary.tex"
+  },
+  "notes": []
+}

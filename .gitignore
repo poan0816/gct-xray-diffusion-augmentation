@@ -1,0 +1,55 @@
+# data and images
+*.jpg
+*.jpeg
+*.png
+*.bmp
+*.tif
+*.tiff
+*.dcm
+*.dicom
+*.nii
+*.nii.gz
+*.zip
+*.rar
+*.7z
+*.tar
+*.tar.gz
+
+# allowed manuscript statistical figures
+!figures/main/*.png
+!figures/main/*.pdf
+!figures/main/*.svg
+!figures/supplementary/*.png
+!figures/supplementary/*.pdf
+!figures/supplementary/*.svg
+
+# model weights
+*.pt
+*.pth
+*.ckpt
+*.safetensors
+*.bin
+*.onnx
+models/
+checkpoints/
+runs/
+wandb/
+tensorboard/
+outputs/
+
+# secrets
+.env
+*.key
+*.pem
+id_rsa*
+*token*
+*secret*
+credentials*
+
+# local paths/cache
+__pycache__/
+.ipynb_checkpoints/
+.DS_Store
+Thumbs.db
+*.log
+.cache/

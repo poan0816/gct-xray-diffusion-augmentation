@@ -1,0 +1,23 @@
+name: Validate release hygiene
+
+on:
+  push:
+  pull_request:
+
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - name: Install dependencies
+        run: pip install -r requirements.txt
+      - name: Run release hygiene validation
+        run: python scripts/validate_release.py
+      - name: Smoke-test figure scripts
+        run: |
+          python figures/main/figure2_make_main_metrics.py
+          python figures/main/figure3_make_metric_divergence.py
+          python figures/main/figure4_make_boundary_summary.py

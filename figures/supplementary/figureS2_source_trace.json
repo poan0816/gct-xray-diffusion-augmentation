@@ -1,0 +1,41 @@
+{
+  "generated_at_utc": "2026-06-19T11:38:59.800120+00:00",
+  "script": "D:\\GCT_Project\\paper_revision_BMC_20260619\\supplementary\\figureS2_make_low18_low36.py",
+  "project_root": "D:\\GCT_Project",
+  "freeze_dir": "D:\\GCT_Project\\paper_freeze_20260619",
+  "source_files": [
+    {
+      "path": "results/downstream/runs_cls_roi512_low/low_summary_fixed_group.csv",
+      "absolute_path": "D:\\GCT_Project\\paper_freeze_20260619\\results\\downstream\\runs_cls_roi512_low\\low_summary_fixed_group.csv",
+      "sha256": "eb9c3d564d931ed795db6730aeb77231736deccdaac7bdda8e51fb3559ebba26",
+      "fields_used": [
+        "level",
+        "method",
+        "roc_auc_mean",
+        "roc_auc_std",
+        "pr_auc_mean",
+        "pr_auc_std",
+        "accuracy",
+        "accuracy.1",
+        "balanced_accuracy",
+        "balanced_accuracy.1",
+        "f1_mean",
+        "f1_std",
+        "precision",
+        "precision.1",
+        "sensitivity_mean",
+        "sensitivity_std",
+        "specificity",
+        "specificity.1"
+      ],
+      "filters": "all low18/low36 rows"
+    }
+  ],
+  "filters": {},
+  "outputs": {
+    "pdf": "D:\\GCT_Project\\paper_revision_BMC_20260619\\supplementary\\figureS2_low18_low36.pdf",
+    "png_preview": "D:\\GCT_Project\\paper_revision_BMC_20260619\\supplementary\\figureS2_low18_low36.png",
+    "script": "D:\\GCT_Project\\paper_revision_BMC_20260619\\supplementary\\figureS2_make_low18_low36.py"
+  },
+  "notes": []
+}

@@ -1,0 +1,19 @@
+\begin{table}[htbp]
+\centering
+\caption{Internal real-image TEST performance at fixed threshold 0.5. Values are mean $\pm$ SD across three seeds.}
+\label{tab:main-results}
+\small
+\begin{tabular}{lrrrrrr}
+\toprule
+Method & ROC-AUC & PR-AUC & Accuracy & F1 & Sensitivity & Specificity \\
+\midrule
+Real & 0.8033 $\pm$ 0.0929 & 0.8539 $\pm$ 0.0655 & 0.7333 $\pm$ 0.0764 & 0.6906 $\pm$ 0.0957 & 0.6000 $\pm$ 0.1000 & 0.8667 $\pm$ 0.0577 \\
+StrongAug & 0.8267 $\pm$ 0.0702 & 0.8790 $\pm$ 0.0355 & 0.7667 $\pm$ 0.0289 & 0.7393 $\pm$ 0.0295 & 0.6667 $\pm$ 0.1155 & 0.8667 $\pm$ 0.1528 \\
+Oversample25 & 0.8433 $\pm$ 0.0416 & 0.8794 $\pm$ 0.0354 & 0.7833 $\pm$ 0.0289 & 0.7776 $\pm$ 0.0407 & 0.7667 $\pm$ 0.1155 & 0.8000 $\pm$ 0.1000 \\
+ROI-CopyPaste25 & 0.8367 $\pm$ 0.0289 & 0.8540 $\pm$ 0.0344 & 0.7500 $\pm$ 0.0500 & 0.7466 $\pm$ 0.0411 & 0.7333 $\pm$ 0.0577 & 0.7667 $\pm$ 0.1155 \\
+v4-random25 & 0.8300 $\pm$ 0.0557 & 0.8668 $\pm$ 0.0447 & 0.7333 $\pm$ 0.0289 & 0.6996 $\pm$ 0.0646 & 0.6333 $\pm$ 0.1155 & 0.8333 $\pm$ 0.0577 \\
+v4-51 & 0.8533 $\pm$ 0.0115 & 0.8961 $\pm$ 0.0180 & 0.7500 $\pm$ 0.0500 & 0.7353 $\pm$ 0.0561 & 0.7000 $\pm$ 0.1000 & 0.8000 $\pm$ 0.1000 \\
+inpaint-selected25 & 0.8533 $\pm$ 0.0252 & 0.8813 $\pm$ 0.0152 & 0.7500 $\pm$ 0.0000 & 0.7162 $\pm$ 0.0179 & 0.6333 $\pm$ 0.0577 & 0.8667 $\pm$ 0.0577 \\
+\bottomrule
+\end{tabular}
+\end{table}

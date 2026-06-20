@@ -1,0 +1,46 @@
+{
+  "generated_at_utc": "2026-06-19T11:38:56.976313+00:00",
+  "script": "D:\\GCT_Project\\paper_revision_BMC_20260619\\figures\\figure2_make_main_metrics.py",
+  "project_root": "D:\\GCT_Project",
+  "freeze_dir": "D:\\GCT_Project\\paper_freeze_20260619",
+  "source_files": [
+    {
+      "path": "results/downstream/protocol_checks/bmc_revision_audit_20260616/main_results_mean_sd_ci.csv",
+      "absolute_path": "D:\\GCT_Project\\paper_freeze_20260619\\results\\downstream\\protocol_checks\\bmc_revision_audit_20260616\\main_results_mean_sd_ci.csv",
+      "sha256": "cbed377ce7bab8204f5e890ac8601b358db4e2c90564f75e361617a48e5536d8",
+      "fields_used": [
+        "group",
+        "metric",
+        "mean",
+        "sd",
+        "n_seeds"
+      ],
+      "filters": "metrics in roc_auc, pr_auc, f1, sensitivity; groups in main method order"
+    }
+  ],
+  "filters": {
+    "metrics": [
+      "roc_auc",
+      "pr_auc",
+      "f1",
+      "sensitivity"
+    ],
+    "methods": [
+      "Real",
+      "StrongAug",
+      "Oversample25",
+      "ROI-CopyPaste25",
+      "v4-random25",
+      "v4-51",
+      "inpaint-selected25"
+    ]
+  },
+  "outputs": {
+    "pdf": "D:\\GCT_Project\\paper_revision_BMC_20260619\\figures\\figure2_main_metrics.pdf",
+    "png_preview": "D:\\GCT_Project\\paper_revision_BMC_20260619\\figures\\figure2_main_metrics.png",
+    "script": "D:\\GCT_Project\\paper_revision_BMC_20260619\\figures\\figure2_make_main_metrics.py"
+  },
+  "notes": [
+    "Error bars are SD across seeds from frozen source table."
+  ]
+}

@@ -1,0 +1,206 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
+  "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" width="775.66753pt" height="168.84pt" viewBox="0 0 775.66753 168.84" xmlns="http://www.w3.org/2000/svg" version="1.1">
+ <metadata>
+  <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+   <cc:Work>
+    <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
+    <dc:date>2026-06-19T19:38:55.930061</dc:date>
+    <dc:format>image/svg+xml</dc:format>
+    <dc:creator>
+     <cc:Agent>
+      <dc:title>Matplotlib v3.10.6, https://matplotlib.org/</dc:title>
+     </cc:Agent>
+    </dc:creator>
+   </cc:Work>
+  </rdf:RDF>
+ </metadata>
+ <defs>
+  <style type="text/css">*{stroke-linejoin: round; stroke-linecap: butt}</style>
+ </defs>
+ <g id="figure_1">
+  <g id="patch_1">
+   <path d="M 0 168.84 
+L 775.66753 168.84 
+L 775.66753 0 
+L 0 0 
+z
+" style="fill: #ffffff"/>
+  </g>
+  <g id="axes_1">
+   <g id="text_1">
+    <g id="patch_2">
+     <path d="M 7.2 91.09125 
+L 158.5075 91.09125 
+Q 161.3075 91.09125 161.3075 88.29125 
+L 161.3075 80.54875 
+Q 161.3075 77.74875 158.5075 77.74875 
+L 7.2 77.74875 
+Q 4.4 77.74875 4.4 80.54875 
+L 4.4 88.29125 
+Q 4.4 91.09125 7.2 91.09125 
+z
+" style="fill: #ffffff; stroke: #333333; stroke-linejoin: miter"/>
+    </g>
+    <text style="font-size: 8px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #262626" x="82.85375" y="86.6275" transform="rotate(-0 82.85375 86.6275)">BTXRD public de-identified X-ray data</text>
+   </g>
+   <g id="patch_3">
+    <path d="M 137.172917 84.42 
+Q 131.404107 84.42 126.753331 84.42 
+" style="fill: none; stroke: #333333; stroke-linecap: round"/>
+    <path d="M 130.153331 86.12 
+L 126.753331 84.42 
+L 130.153331 82.72 
+" style="fill: none; stroke: #333333; stroke-linecap: round"/>
+   </g>
+   <g id="text_2">
+    <g id="patch_4">
+     <path d="M 117.976359 95.570375 
+L 241.931359 95.570375 
+Q 244.731359 95.570375 244.731359 92.770375 
+L 244.731359 76.069625 
+Q 244.731359 73.269625 241.931359 73.269625 
+L 117.976359 73.269625 
+Q 115.176359 73.269625 115.176359 76.069625 
+L 115.176359 92.770375 
+Q 115.176359 95.570375 117.976359 95.570375 
+z
+" style="fill: #ffffff; stroke: #333333; stroke-linejoin: miter"/>
+    </g>
+    <text style="font-size: 8px; font-family: 'DejaVu Sans'; fill: #262626" transform="translate(133.452609 82.148375)">ROI crop preprocessing</text>
+    <text style="font-size: 8px; font-family: 'DejaVu Sans'; fill: #262626" transform="translate(117.976359 91.106625)">512x512 lesion-centered crops</text>
+   </g>
+   <g id="patch_5">
+    <path d="M 234.273026 84.42 
+Q 228.504216 84.42 223.85344 84.42 
+" style="fill: none; stroke: #333333; stroke-linecap: round"/>
+    <path d="M 227.25344 86.12 
+L 223.85344 84.42 
+L 227.25344 82.72 
+" style="fill: none; stroke: #333333; stroke-linecap: round"/>
+   </g>
+   <g id="text_3">
+    <g id="patch_6">
+     <path d="M 207.456468 95.570375 
+L 346.651468 95.570375 
+Q 349.451468 95.570375 349.451468 92.770375 
+L 349.451468 76.069625 
+Q 349.451468 73.269625 346.651468 73.269625 
+L 207.456468 73.269625 
+Q 204.656468 73.269625 204.656468 76.069625 
+L 204.656468 92.770375 
+Q 204.656468 95.570375 207.456468 95.570375 
+z
+" style="fill: #ffffff; stroke: #333333; stroke-linejoin: miter"/>
+    </g>
+    <text style="font-size: 8px; font-family: 'DejaVu Sans'; fill: #262626" transform="translate(232.317718 82.148375)">Fixed image-level split</text>
+    <text style="font-size: 8px; font-family: 'DejaVu Sans'; fill: #262626" transform="translate(207.456468 91.106625)">train 72+72, val 9+9, TEST 10+10</text>
+   </g>
+   <g id="patch_7">
+    <path d="M 331.373135 84.42 
+Q 325.604325 84.42 320.953549 84.42 
+" style="fill: none; stroke: #333333; stroke-linecap: round"/>
+    <path d="M 324.353549 86.12 
+L 320.953549 84.42 
+L 324.353549 82.72 
+" style="fill: none; stroke: #333333; stroke-linecap: round"/>
+   </g>
+   <g id="text_4">
+    <g id="patch_8">
+     <path d="M 284.709077 95.570375 
+L 463.599077 95.570375 
+Q 466.399077 95.570375 466.399077 92.770375 
+L 466.399077 76.069625 
+Q 466.399077 73.269625 463.599077 73.269625 
+L 284.709077 73.269625 
+Q 281.909077 73.269625 281.909077 76.069625 
+L 281.909077 92.770375 
+Q 281.909077 95.570375 284.709077 95.570375 
+z
+" style="fill: #ffffff; stroke: #333333; stroke-linejoin: miter"/>
+    </g>
+    <text style="font-size: 8px; font-family: 'DejaVu Sans'; fill: #262626" transform="translate(325.209077 82.148375)">Train-only augmentation</text>
+    <text style="font-size: 8px; font-family: 'DejaVu Sans'; fill: #262626" transform="translate(284.709077 91.106625)">synthetic / inpaint / copy-paste / oversample</text>
+   </g>
+   <g id="patch_9">
+    <path d="M 428.473244 84.42 
+Q 422.704434 84.42 418.053659 84.42 
+" style="fill: none; stroke: #333333; stroke-linecap: round"/>
+    <path d="M 421.453659 86.12 
+L 418.053659 84.42 
+L 421.453659 82.72 
+" style="fill: none; stroke: #333333; stroke-linecap: round"/>
+   </g>
+   <g id="text_5">
+    <g id="patch_10">
+     <path d="M 401.925436 95.570375 
+L 540.582936 95.570375 
+Q 543.382936 95.570375 543.382936 92.770375 
+L 543.382936 76.069625 
+Q 543.382936 73.269625 540.582936 73.269625 
+L 401.925436 73.269625 
+Q 399.125436 73.269625 399.125436 76.069625 
+L 399.125436 92.770375 
+Q 399.125436 95.570375 401.925436 95.570375 
+z
+" style="fill: #ffffff; stroke: #333333; stroke-linejoin: miter"/>
+    </g>
+    <text style="font-size: 8px; font-family: 'DejaVu Sans'; fill: #262626" transform="translate(416.294186 82.148375)">ResNet18 classifier training</text>
+    <text style="font-size: 8px; font-family: 'DejaVu Sans'; fill: #262626" transform="translate(401.925436 91.106625)">3 seeds; shared loss/sampler rules</text>
+   </g>
+   <g id="patch_11">
+    <path d="M 525.573353 84.42 
+Q 519.804543 84.42 515.153768 84.42 
+" style="fill: none; stroke: #333333; stroke-linecap: round"/>
+    <path d="M 518.553768 86.12 
+L 515.153768 84.42 
+L 518.553768 82.72 
+" style="fill: none; stroke: #333333; stroke-linecap: round"/>
+   </g>
+   <g id="text_6">
+    <g id="patch_12">
+     <path d="M 501.050546 95.570375 
+L 635.658046 95.570375 
+Q 638.458046 95.570375 638.458046 92.770375 
+L 638.458046 76.069625 
+Q 638.458046 73.269625 635.658046 73.269625 
+L 501.050546 73.269625 
+Q 498.250546 73.269625 498.250546 76.069625 
+L 498.250546 92.770375 
+Q 498.250546 95.570375 501.050546 95.570375 
+z
+" style="fill: #ffffff; stroke: #333333; stroke-linejoin: miter"/>
+    </g>
+    <text style="font-size: 8px; font-family: 'DejaVu Sans'; fill: #262626" transform="translate(508.765546 82.148375)">Real-only validation and TEST</text>
+    <text style="font-size: 8px; font-family: 'DejaVu Sans'; fill: #262626" transform="translate(501.050546 91.106625)">ranking + fixed-threshold metrics</text>
+   </g>
+   <g id="patch_13">
+    <path d="M 622.673462 84.42 
+Q 616.904652 84.42 612.253877 84.42 
+" style="fill: none; stroke: #333333; stroke-linecap: round"/>
+    <path d="M 615.653877 86.12 
+L 612.253877 84.42 
+L 615.653877 82.72 
+" style="fill: none; stroke: #333333; stroke-linecap: round"/>
+   </g>
+   <g id="text_7">
+    <g id="patch_14">
+     <path d="M 562.44128 95.570375 
+L 768.46753 95.570375 
+Q 771.26753 95.570375 771.26753 92.770375 
+L 771.26753 76.069625 
+Q 771.26753 73.269625 768.46753 73.269625 
+L 562.44128 73.269625 
+Q 559.64128 73.269625 559.64128 76.069625 
+L 559.64128 92.770375 
+Q 559.64128 95.570375 562.44128 95.570375 
+z
+" style="fill: #ffffff; stroke: #333333; stroke-linejoin: miter"/>
+    </g>
+    <text style="font-size: 8px; font-family: 'DejaVu Sans'; fill: #262626" transform="translate(627.37378 82.148375)">Boundary analyses</text>
+    <text style="font-size: 8px; font-family: 'DejaVu Sans'; fill: #262626" transform="translate(562.44128 91.106625)">full image, segmentation, low18/low36, external v6</text>
+   </g>
+  </g>
+ </g>
+</svg>

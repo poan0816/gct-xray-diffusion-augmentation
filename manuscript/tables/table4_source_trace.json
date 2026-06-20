@@ -1,0 +1,24 @@
+{
+  "generated_at_utc": "2026-06-19T11:39:00.218810+00:00",
+  "script": "D:\\GCT_Project\\tools\\build_bmc_revision_package_20260619.py",
+  "project_root": "D:\\GCT_Project",
+  "freeze_dir": "D:\\GCT_Project\\paper_freeze_20260619",
+  "source_files": [
+    {
+      "path": "results/external_pilot_v6/metrics/external_results_summary_case_level.csv",
+      "absolute_path": "D:\\GCT_Project\\paper_freeze_20260619\\results\\external_pilot_v6\\metrics\\external_results_summary_case_level.csv",
+      "sha256": "a48aa04057a4a124712de04e29a693aa62254ed02fa0d6b7949d506e2bee634a",
+      "fields_used": [
+        "method",
+        "roc_auc_mean",
+        "pr_auc_mean"
+      ],
+      "filters": "all methods"
+    }
+  ],
+  "filters": {},
+  "outputs": {
+    "tex": "D:\\GCT_Project\\paper_revision_BMC_20260619\\tables\\table4_or_supp_external_v6.tex"
+  },
+  "notes": []
+}
