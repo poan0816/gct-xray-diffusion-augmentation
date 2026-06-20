@@ -251,7 +251,7 @@ Not applicable. This study used publicly available de-identified radiographic im
 
 ## Availability of data and materials
 
-The BTXRD dataset analyzed in this study is publicly available at https://doi.org/10.6084/m9.figshare.27865398. Fixed manifests, derived result tables, figure-generation scripts, source-trace files, and analysis scripts generated for this manuscript will be made available at [GITHUB_URL]. Original BTXRD radiographic images are not redistributed in the GitHub repository and should be obtained from the original data source. External pilot data are not publicly redistributed because redistribution permission has not been confirmed. Large model checkpoints are not included in the repository unless separately confirmed by the author.
+The BTXRD dataset analyzed in this study is publicly available at https://doi.org/10.6084/m9.figshare.27865398. Fixed manifests, derived result tables, figure-generation scripts, source-trace files, and analysis scripts generated for this manuscript are available at https://github.com/poan0816/gct-xray-diffusion-augmentation. Original BTXRD radiographic images are not redistributed in the GitHub repository and should be obtained from the original data source. External pilot data are not publicly redistributed because redistribution permission has not been confirmed. Large model checkpoints are not included in the repository unless separately confirmed by the author.
 
 ## Competing interests
 
@@ -271,7 +271,7 @@ The author thanks the BTXRD dataset providers for making the public de-identifie
 
 ## Code availability
 
-The code for preprocessing, experiment configuration, result summarization, evidence tracing, and figure/table generation will be made available at [GITHUB_URL]. Large model checkpoints, original radiographic images, and external pilot data are not included in the repository.
+The code for preprocessing, experiment configuration, result summarization, evidence tracing, and figure/table generation is available at https://github.com/poan0816/gct-xray-diffusion-augmentation. Large model checkpoints, original radiographic images, and external pilot data are not included in the repository.
 
 ## Use of AI tools
 
